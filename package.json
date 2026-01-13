@@ -80,7 +80,7 @@
     "@adonisjs/core": "^6.17.0",
     "@adonisjs/cors": "^2.2.1",
     "@adonisjs/lock": "^1.1.1",
-    "@adonisjs/lucid": "^21.5.1",
+    "@adonisjs/lucid": "^21.8.2",
     "@vinejs/vine": "^3.0.0",
     "bad-words": "^4.0.0",
     "cron": "^3.3.2",
