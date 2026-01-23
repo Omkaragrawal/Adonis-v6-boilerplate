@@ -84,7 +84,7 @@
     "@vinejs/vine": "^3.0.0",
     "bad-words": "^4.0.0",
     "cron": "^3.3.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "luxon": "^3.5.0",
     "nanoid": "^5.0.9",
     "nanoid-dictionary": "^4.3.0",
